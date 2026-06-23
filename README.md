@@ -1,4 +1,4 @@
-# SpendWise 💸
+# SpendWise 
 
 A simple personal finance tracker built with React + Vite. Track income and expenses, filter by type, and see your balance at a glance — all in Indian Rupees (₹).
 
@@ -32,7 +32,6 @@ npm run dev
 npm run build
 ```
 
-Output goes to `dist/` — ready to deploy to Netlify, Vercel, or GitHub Pages.
 
 ## Live Demo
 
